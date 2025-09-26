@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="zxx" translate="no">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!--libs-->
+    <link rel="stylesheet" href="./libs/normalize.css" />
+  </head>
+  <body class="body">
+    <header class="header">
+      <div class="container">
+        <div class="header-row">
+          <a href="./index.html" class="logo">
+            <img src="./img/logo.svg" alt="Логотип" />
+          </a>
+          <div class="header-buttons">
+            <!-- Войти -->
+            <button class="button primary" type="button">
+              <span>
+                <img src="./img/icons/user.svg" alt="Корзина" />
+              </span>
+              <span> Войти </span>
+            </button>
+            <!-- Корзина -->
+            <button class="button" type="button">
+              <span>
+                <img src="./img/icons/shopping-cart.svg" alt="Корзина" />
+              </span>
+              <span> Корзина </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="main">
+      <section data-banner="banner" class="banner">
+        <!-- дата атрибут -->
+        <div class="container">
+          <div class="banner-item">
+            <div class="banner-item-content">
+              <h2 class="banner-title">Онлайн-сервис доставки еды на дом</h2>
+              <p class="banner-description">
+                Блюда из любимого ресторана привезет курьер в перчатках, маске и
+                с антисептиком
+              </p>
+            </div>
+
+            <div class="banner-image">
+              <img src="./img/banner.png" alt="Баннер картинка" />
+            </div>
+          </div>
+        </div>
+      </section>
+      <section data-restaurant="restaurants" class="restaurants">
+        <div class="container">
+          <div class="restaurants-top">
+            <h2 class="title-2">Рестораны</h2>
+            <form class="restauirants-search">
+              <label class="search-label">
+                <input
+                  type="search"
+                  class="search"
+                  placeholder="Поиск блюд и ресторанов"
+                />
+                <span class="search-icon">
+                  <img src="./img/icons/search.svg" alt="поиск" />
+                </span>
+              </label>
+            </form>
+          </div>
+          <!-- CARDS -->
+          <ul class="restaurants-list">
+            <!-- CARD-1 -->
+            <li>
+              <!--?name - постоянное место хранение-->
+              <a
+                class="restaurant-list"
+                href="./restaurant-1.html?name=PizzaPlus"
+              >
+                <div class="restaurant">
+                  <div class="restaurant-image">
+                    <img
+                      src="./img/restaurant-1.jpg"
+                      class="image"
+                      alt="Пицца плюс"
+                    />
+                  </div>
+                  <div class="restaurant-content">
+                    <div class="restaurant-content-top">
+                      <h3 class="restaurant-title">Пицца плюс</h3>
+                      <time class="time">50 мин</time>
+                    </div>
+                    <div class="restaurant-content-details">
+                      <div class="rating">
+                        <span>
+                          <img src="./img/icons/star.svg" alt="рейтинг" />
+                        </span>
+                        <span> 4.5 </span>
+                      </div>
+                      <p class="description">
+                        <span>От 900 ₽ </span><span class="dot">&#8226;</span>
+                        <span>Пицца</span>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <!-- CARD-2 -->
+            <li>
+              <a class="restaurant-list" href="./restaurant-1.html?name=Tanuki">
+                <div class="restaurant">
+                  <div class="restaurant-image">
+                    <img
+                      src="./img/restaurant-2.jpg"
+                      class="image"
+                      alt="Пицца плюс"
+                    />
+                  </div>
+                  <div class="restaurant-content">
+                    <div class="restaurant-content-top">
+                      <h3 class="restaurant-title">Тануки</h3>
+                      <time class="time">50 мин</time>
+                    </div>
+                    <div class="restaurant-content-details">
+                      <div class="rating">
+                        <span>
+                          <img src="./img/icons/star.svg" alt="рейтинг" />
+                        </span>
+                        <span> 4.5 </span>
+                      </div>
+                      <p class="description">
+                        <span>От 900 ₽ </span><span class="dot">&#8226;</span>
+                        <span>Пицца</span>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <!-- CARD-3 -->
+            <li>
+              <a
+                class="restaurant-list"
+                href="./restaurant-1.html?name=Пицца плюс"
+              >
+                <div class="restaurant">
+                  <div class="restaurant-image">
+                    <img
+                      src="./img/restaurant-3.jpg"
+                      class="image"
+                      alt="Пицца плюс"
+                    />
+                  </div>
+                  <div class="restaurant-content">
+                    <div class="restaurant-content-top">
+                      <h3 class="restaurant-title">FoodBand</h3>
+                      <time class="time">50 мин</time>
+                    </div>
+                    <div class="restaurant-content-details">
+                      <div class="rating">
+                        <span>
+                          <img src="./img/icons/star.svg" alt="рейтинг" />
+                        </span>
+                        <span> 4.5 </span>
+                      </div>
+                      <p class="description">
+                        <span>От 900 ₽ </span><span class="dot">&#8226;</span>
+                        <span>Пицца</span>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <!-- CARD-4 -->
+            <li>
+              <a
+                class="restaurant-list"
+                href="./restaurant-1.html?name=Пицца плюс"
+              >
+                <div class="restaurant">
+                  <div class="restaurant-image">
+                    <img
+                      src="./img/restaurant-4.jpg"
+                      class="image"
+                      alt="Пицца плюс"
+                    />
+                  </div>
+                  <div class="restaurant-content">
+                    <div class="restaurant-content-top">
+                      <h3 class="restaurant-title">Жадина пицца</h3>
+                      <time class="time">50 мин</time>
+                    </div>
+                    <div class="restaurant-content-details">
+                      <div class="rating">
+                        <span>
+                          <img src="./img/icons/star.svg" alt="рейтинг" />
+                        </span>
+                        <span> 4.5 </span>
+                      </div>
+                      <p class="description">
+                        <span>От 900 ₽ </span><span class="dot">&#8226;</span>
+                        <span>Пицца</span>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <!-- CARD-5 -->
+            <li>
+              <a
+                class="restaurant-list"
+                href="./restaurant-1.html?name=Пицца плюс"
+              >
+                <div class="restaurant">
+                  <div class="restaurant-image">
+                    <img
+                      src="./img/restaurant-5.jpg"
+                      class="image"
+                      alt="Пицца плюс"
+                    />
+                  </div>
+                  <div class="restaurant-content">
+                    <div class="restaurant-content-top">
+                      <h3 class="restaurant-title">Точка еды</h3>
+                      <time class="time">50 мин</time>
+                    </div>
+                    <div class="restaurant-content-details">
+                      <div class="rating">
+                        <span>
+                          <img src="./img/icons/star.svg" alt="рейтинг" />
+                        </span>
+                        <span> 4.5 </span>
+                      </div>
+                      <p class="description">
+                        <span>От 900 ₽ </span><span class="dot">&#8226;</span>
+                        <span>Пицца</span>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <!-- CARD-6 -->
+            <li>
+              <a
+                class="restaurant-list"
+                href="./restaurant-1.html?name=Пицца плюс"
+              >
+                <div class="restaurant">
+                  <div class="restaurant-image">
+                    <img
+                      src="./img/restaurant-6.jpg"
+                      class="image"
+                      alt="Пицца плюс"
+                    />
+                  </div>
+                  <div class="restaurant-content">
+                    <div class="restaurant-content-top">
+                      <h3 class="restaurant-title">PizzaBurger</h3>
+                      <time class="time">50 мин</time>
+                    </div>
+                    <div class="restaurant-content-details">
+                      <div class="rating">
+                        <span>
+                          <img src="./img/icons/star.svg" alt="рейтинг" />
+                        </span>
+                        <span> 4.5 </span>
+                      </div>
+                      <p class="description">
+                        <span>От 900 ₽ </span><span class="dot">&#8226;</span>
+                        <span>Пицца</span>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-row">
+          <!-- footer-left -->
+          <div class="footer-left">
+            <a href="./index.html" class="logo">
+              <img src="./img/logo.svg" alt="Логотип" />
+            </a>
+            <nav class="footer-links">
+              <a href="#!" class="footer-link">Ресторанам</a>
+              <a href="#!" class="footer-link">Курьерам</a>
+              <a href="#!" class="footer-link">Пресс-центр</a>
+              <a href="#!" class="footer-link">Контакты</a>
+            </nav>
+          </div>
+          <!-- footer-right -->
+          <div class="footer-right">
+            <!-- a[href="#!"].social-link*3{$} -->
+            <a href="#!" class="social-link">
+              <img src="./img/icons/instagram.svg" alt="insta-icon" />
+            </a>
+            <a href="#!" class="social-link">
+              <img src="./img/icons/facebook.svg" alt="fb-icon" />
+            </a>
+            <a href="#!" class="social-link">
+              <img src="./img/icons/vk.svg" alt="vk-icon" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/globals.css" />
+  </body>
+</html>
